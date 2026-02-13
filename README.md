@@ -155,6 +155,28 @@ node src/index.js export-rules --language java --output ./docs/java-rules
 - Verify your token has access to projects
 - Check project visibility settings
 
+## SonarQube Agent Integration
+
+This CLI works with the **OpenClaw SonarQube Agent** skill for AI-powered assistance:
+
+```bash
+# Install the agent skill
+cd ~/.openclaw/workspace/skills
+git clone https://github.com/admcilgin/openclaw-skills.git temp
+mv temp/skills/sonarqube-agent .
+rm -rf temp
+```
+
+Then use natural language in OpenClaw:
+```
+"Setup SonarQube with URL https://your-sonarqube.com and token squ_xxx"
+"Add project my-project"
+"Get issues for my-project"
+"How do I fix this SQL injection?"
+```
+
+See [AGENT_INTEGRATION.md](./AGENT_INTEGRATION.md) for full details.
+
 ## License
 
 MIT License - Adem Cilgin
